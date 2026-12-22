@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Academic Performance Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Student Academic Performance Prediction</h1>
+        <p>Enter student details to predict academic performance.</p>
+
+        <form action="/predict" method="POST">
+
+            <label>Age</label>
+            <input type="number" name="age" min="15" max="22" required>
+
+            <label>School</label>
+            <select name="school" required>
+                <option value="GP">GP</option>
+                <option value="MS">MS</option>
+            </select>
+
+            <label>Gender</label>
+            <select name="sex" required>
+                <option value="F">Female</option>
+                <option value="M">Male</option>
+            </select>
+
+            <label>Study Time</label>
+            <select name="studytime" required>
+                <option value="1">Less than 2 hours</option>
+                <option value="2">2 to 5 hours</option>
+                <option value="3">5 to 10 hours</option>
+                <option value="4">More than 10 hours</option>
+            </select>
+
+            <label>Past Class Failures</label>
+            <input type="number" name="failures" min="0" max="4" required>
+
+            <label>Absences</label>
+            <input type="number" name="absences" min="0" required>
+
+            <label>First Period Grade (G1)</label>
+            <input type="number" name="g1" min="0" max="20" required>
+
+            <label>Second Period Grade (G2)</label>
+            <input type="number" name="g2" min="0" max="20" required>
+
+            <button type="submit">Predict Performance</button>
+
+        </form>
+
+        {% if prediction %}
+        <div class="result">
+            <h2>Prediction Result</h2>
+            <p>{{ prediction }}</p>
+        </div>
+        {% endif %}
+        <a href="/download" class="download-btn">
+            Download Prediction History
+        </a>
+        <h2>Prediction History</h2>
+
+        <div style="overflow-x: auto;">
+            <table border="1" cellpadding="10" cellspacing="0" width="100%">
+                <tr>
+                    <th>Age</th>
+                    <th>School</th>
+                    <th>Gender</th>
+                    <th>Study Time</th>
+                    <th>Past Failures</th>
+                    <th>Absences</th>
+                    <th>G1</th>
+                    <th>G2</th>
+                    <th>Prediction</th>
+                </tr>
+
+                {% for item in history %}
+                <tr>
+                    <td>{{ item["Age"] }}</td>
+                    <td>{{ item["School"] }}</td>
+                    <td>{{ item["Gender"] }}</td>
+                    <td>{{ item["Study Time"] }}</td>
+                    <td>{{ item["Past Failures"] }}</td>
+                    <td>{{ item["Absences"] }}</td>
+                    <td>{{ item["G1"] }}</td>
+                    <td>{{ item["G2"] }}</td>
+                    <td>{{ item["Prediction"] }}</td>
+                </tr>
+                {% endfor %}
+            </table>
+        </div>
