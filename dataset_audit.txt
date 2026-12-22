@@ -1,0 +1,19 @@
+DATASET AUDIT REPORT
+
+Project: Student Academic Performance Prediction
+
+Dataset: UCI Student Performance
+File: student-por.csv
+
+Total Records: 649
+Total Columns: 33
+
+Missing Values: 0
+
+Target Variable: G3
+
+Dataset Status: Successfully Loaded
+
+Inspection Status: Completed
+
+Mentor Approval: Pending

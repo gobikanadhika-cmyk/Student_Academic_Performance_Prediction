@@ -1,0 +1,22 @@
+PROJECT TITLE:
+Student Academic Performance Prediction
+Using Machine Learning
+
+STUDENT PROJECT OBJECTIVE:
+To predict student academic performance
+using machine learning algorithms.
+
+PREFERRED DATASET:
+UCI Student Performance Dataset
+
+ALTERNATIVE DATASETS:
+1. Student Performance Factors
+2. Open University Learning Analytics Dataset
+
+PROPOSED ML ALGORITHMS:
+1. Logistic Regression
+2. Decision Tree
+3. Random Forest
+
+STATUS:
+Waiting for Mentor Approval.

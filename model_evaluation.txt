@@ -1,0 +1,47 @@
+STUDENT ACADEMIC PERFORMANCE PREDICTION
+MODEL EVALUATION REPORT
+
+Dataset:
+UCI Student Performance Dataset (student-por.csv)
+
+Total Records:
+649
+
+Target Variable:
+G3 (Final Grade)
+
+Classification:
+Good Academic Performance: G3 >= 10
+Needs Academic Support: G3 < 10
+
+Models Evaluated:
+
+1. Logistic Regression
+Accuracy: 90%
+Precision (Class 1): 0.94
+Recall (Class 1): 0.94
+F1 Score (Class 1): 0.94
+
+2. Decision Tree
+Accuracy: 83.08%
+Precision (Class 1): 0.92
+Recall (Class 1): 0.88
+F1 Score (Class 1): 0.90
+
+3. Random Forest
+Accuracy: 90.77%
+Precision (Class 1): 0.95
+Recall (Class 1): 0.95
+F1 Score (Class 1): 0.95
+
+Best Performing Model:
+Random Forest
+
+Conclusion:
+Random Forest achieved the highest test accuracy
+of approximately 90.77% among the three evaluated models.
+
+This project provides an academic performance
+classification result based on the selected student data.
+It should be used as a supportive indicator, not as
+a definitive judgment of a student's ability.
